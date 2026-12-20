@@ -37,7 +37,7 @@ class ZeroCalendarRepository(private val db: ZeroCalendarDatabase) {
 
     suspend fun insertFocusSession(session: FocusSessionEntity): Long = focusDao.insert(session)
 
-    /** Expands recurring events into concrete occurrences within [startDate..endDate]. */
+    /** Expands recurring events into concrete occurrences within startDate..endDate. */
     fun expandEvents(
         allEvents: List<EventEntity>,
         startDate: LocalDate,
